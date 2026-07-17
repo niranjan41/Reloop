@@ -1,4 +1,5 @@
-const OR_KEY = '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'
+// API key should be set via environment variable VITE_OPENROUTER_KEY
+const OR_KEY = import.meta.env.VITE_OPENROUTER_KEY || ''
 const MODEL  = 'anthropic/claude-sonnet-4-5'
 
 const DEMO_RESULTS = [
