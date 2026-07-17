@@ -1,0 +1,59 @@
+<svg width="320" height="240" viewBox="0 0 320 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background blobs -->
+  <circle cx="160" cy="120" r="100" fill="#E8F5E3" opacity="0.5"/>
+  <circle cx="80" cy="60" r="30" fill="#C5ECC2" opacity="0.3"/>
+  <circle cx="250" cy="180" r="40" fill="#C5ECC2" opacity="0.25"/>
+
+  <!-- Person body -->
+  <circle cx="100" cy="58" r="20" fill="#FDDCB5"/>
+  <path d="M70 130 Q100 105 130 130 L125 190 L75 190 Z" fill="#2D7A28"/>
+  <!-- Arms -->
+  <path d="M72 140 Q50 155 48 175" stroke="#FDDCB5" stroke-width="12" stroke-linecap="round"/>
+  <path d="M128 140 Q155 145 165 138" stroke="#FDDCB5" stroke-width="12" stroke-linecap="round"/>
+  <!-- Legs -->
+  <path d="M85 190 L80 230" stroke="#1E4D14" stroke-width="10" stroke-linecap="round"/>
+  <path d="M115 190 L120 230" stroke="#1E4D14" stroke-width="10" stroke-linecap="round"/>
+  <!-- Hair -->
+  <path d="M80 48 Q100 30 120 48" fill="#3D2B1F"/>
+  <ellipse cx="100" cy="44" rx="20" ry="12" fill="#3D2B1F"/>
+
+  <!-- Garment being held (t-shirt) -->
+  <path d="M160 125 L178 108 L192 114 L206 108 L224 125 L213 132 L213 168 L171 168 L171 132 Z" fill="#DCFCE7" stroke="#2D7A28" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Shirt collar -->
+  <path d="M185 108 Q192 118 199 108" stroke="#2D7A28" stroke-width="1.5" fill="none"/>
+
+  <!-- Phone -->
+  <rect x="232" y="70" width="66" height="110" rx="10" fill="#1E4D14"/>
+  <rect x="238" y="80" width="54" height="88" rx="5" fill="#F9FAFB"/>
+  <!-- Screen scan corners -->
+  <path d="M243 86 L243 82 L247 82" stroke="#3A9B33" stroke-width="2" stroke-linecap="round"/>
+  <path d="M287 86 L287 82 L283 82" stroke="#3A9B33" stroke-width="2" stroke-linecap="round"/>
+  <path d="M243 162 L243 166 L247 166" stroke="#3A9B33" stroke-width="2" stroke-linecap="round"/>
+  <path d="M287 162 L287 166 L283 166" stroke="#3A9B33" stroke-width="2" stroke-linecap="round"/>
+  <!-- Scan line -->
+  <line x1="240" y1="124" x2="290" y2="124" stroke="#5CB856" stroke-width="1.5" stroke-dasharray="3 2"/>
+  <!-- Screen garment icon -->
+  <path d="M254 106 L261 100 L265 102 L269 100 L276 106 L272 109 L272 125 L258 125 L258 109 Z" fill="#C5ECC2" stroke="#2D7A28" stroke-width="1"/>
+  <!-- Notch -->
+  <rect x="256" y="73" width="18" height="4" rx="2" fill="#3A9B33" opacity="0.4"/>
+
+  <!-- Floating result chip -->
+  <rect x="170" y="55" width="88" height="44" rx="10" fill="white" filter="url(#shadow)"/>
+  <circle cx="186" cy="72" r="8" fill="#DCFCE7"/>
+  <path d="M182 72 L185 75 L190 68" stroke="#16A34A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="198" y="65" width="50" height="5" rx="2.5" fill="#E5E7EB"/>
+  <rect x="198" y="74" width="36" height="5" rx="2.5" fill="#E5E7EB"/>
+  <rect x="198" y="83" width="42" height="5" rx="2.5" fill="#DCFCE7"/>
+
+  <!-- Sparkles -->
+  <circle cx="50" cy="170" r="5" fill="#8FD48A" opacity="0.6"/>
+  <circle cx="40" cy="150" r="3" fill="#C5ECC2"/>
+  <circle cx="305" cy="55" r="4" fill="#8FD48A" opacity="0.5"/>
+  <path d="M304 40 L306 46 L312 48 L306 50 L304 56 L302 50 L296 48 L302 46 Z" fill="#C5ECC2" opacity="0.7"/>
+
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#000" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+</svg>

@@ -1,0 +1,63 @@
+<svg width="280" height="200" viewBox="0 0 280 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="140" cy="110" r="85" fill="#E8F5E3" opacity="0.4"/>
+
+  <!-- Ground -->
+  <ellipse cx="140" cy="178" rx="90" ry="12" fill="#C5ECC2" opacity="0.5"/>
+
+  <!-- Plant stem -->
+  <path d="M140 178 L140 100" stroke="#2D7A28" stroke-width="5" stroke-linecap="round"/>
+  <!-- Branch left -->
+  <path d="M140 140 Q115 125 108 108" stroke="#2D7A28" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Branch right -->
+  <path d="M140 125 Q165 112 172 96" stroke="#2D7A28" stroke-width="3.5" stroke-linecap="round"/>
+
+  <!-- Big left leaf -->
+  <path d="M108 108 Q88 88 100 68 Q128 80 108 108 Z" fill="#3A9B33"/>
+  <path d="M108 108 Q100 85 100 68" stroke="#2D7A28" stroke-width="1.5" stroke-linecap="round"/>
+
+  <!-- Big right leaf -->
+  <path d="M172 96 Q192 76 180 56 Q152 68 172 96 Z" fill="#3A9B33"/>
+  <path d="M172 96 Q178 73 180 56" stroke="#2D7A28" stroke-width="1.5" stroke-linecap="round"/>
+
+  <!-- Top center leaf -->
+  <path d="M140 100 Q120 78 132 56 Q156 68 140 100 Z" fill="#5CB856"/>
+  <path d="M140 100 Q134 76 132 56" stroke="#2D7A28" stroke-width="1.5" stroke-linecap="round"/>
+
+  <!-- Small leaves -->
+  <path d="M140 155 Q124 148 122 136 Q138 136 140 155 Z" fill="#8FD48A"/>
+  <path d="M140 148 Q155 140 158 128 Q142 129 140 148 Z" fill="#8FD48A"/>
+
+  <!-- Person standing next to plant -->
+  <circle cx="218" cy="112" r="16" fill="#FDDCB5"/>
+  <ellipse cx="218" cy="105" rx="16" ry="9" fill="#3D2B1F"/>
+  <path d="M198 148 Q218 132 238 148 L233 180 L203 180 Z" fill="#2D7A28"/>
+  <path d="M199 150 Q184 155 178 165" stroke="#FDDCB5" stroke-width="10" stroke-linecap="round"/>
+  <path d="M237 150 Q248 145 250 135" stroke="#FDDCB5" stroke-width="10" stroke-linecap="round"/>
+  <!-- Water can in hand -->
+  <rect x="245" y="124" width="18" height="14" rx="3" fill="#60A5FA" opacity="0.8"/>
+  <path d="M255 138 Q265 142 258 150" stroke="#60A5FA" stroke-width="2" opacity="0.6" stroke-linecap="round"/>
+
+  <!-- Water drops -->
+  <ellipse cx="240" cy="162" rx="3" ry="4" fill="#93C5FD" opacity="0.7"/>
+  <ellipse cx="248" cy="168" rx="2.5" ry="3.5" fill="#93C5FD" opacity="0.6"/>
+  <ellipse cx="234" cy="170" rx="2" ry="3" fill="#93C5FD" opacity="0.5"/>
+
+  <!-- Stats floating -->
+  <rect x="22" y="68" width="72" height="40" rx="10" fill="white" filter="url(#sh)"/>
+  <text x="36" y="85" font-family="-apple-system,sans-serif" font-size="16" font-weight="800" fill="#2D7A28">3.6</text>
+  <text x="36" y="98" font-family="-apple-system,sans-serif" font-size="9" fill="#6B7280">kg CO₂ saved</text>
+
+  <rect x="22" y="118" width="72" height="40" rx="10" fill="white" filter="url(#sh)"/>
+  <text x="30" y="135" font-family="-apple-system,sans-serif" font-size="16" font-weight="800" fill="#2D7A28">2.7K</text>
+  <text x="30" y="148" font-family="-apple-system,sans-serif" font-size="9" fill="#6B7280">litres water</text>
+
+  <!-- Sparkles -->
+  <circle cx="55" cy="45" r="4" fill="#FFD166" opacity="0.7"/>
+  <circle cx="270" cy="75" r="3" fill="#8FD48A" opacity="0.6"/>
+
+  <defs>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#000" flood-opacity="0.07"/>
+    </filter>
+  </defs>
+</svg>

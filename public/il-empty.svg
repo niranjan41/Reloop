@@ -1,0 +1,23 @@
+<svg width="220" height="180" viewBox="0 0 220 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="110" cy="90" r="72" fill="#E8F5E3" opacity="0.4"/>
+
+  <!-- Ground -->
+  <ellipse cx="110" cy="158" rx="56" ry="8" fill="#C5ECC2" opacity="0.5"/>
+
+  <!-- Pot -->
+  <path d="M84 158 L90 128 L130 128 L136 158 Z" fill="#D97706" opacity="0.7"/>
+  <rect x="80" y="120" width="60" height="12" rx="6" fill="#F59E0B" opacity="0.8"/>
+  <!-- Soil -->
+  <ellipse cx="110" cy="126" rx="26" ry="6" fill="#92400E" opacity="0.4"/>
+
+  <!-- Small sprout -->
+  <path d="M110 126 L110 80" stroke="#2D7A28" stroke-width="4" stroke-linecap="round"/>
+  <path d="M110 105 Q94 96 90 82 Q108 82 110 105 Z" fill="#3A9B33"/>
+  <path d="M110 92 Q126 83 130 69 Q112 70 110 92 Z" fill="#5CB856"/>
+
+  <!-- Sparkles -->
+  <path d="M68 62 L70 68 L76 70 L70 72 L68 78 L66 72 L60 70 L66 68 Z" fill="#FFD166" opacity="0.8"/>
+  <circle cx="155" cy="58" r="5" fill="#8FD48A" opacity="0.6"/>
+  <circle cx="162" cy="72" r="3" fill="#C5ECC2"/>
+  <circle cx="52" cy="100" r="4" fill="#8FD48A" opacity="0.4"/>
+</svg>

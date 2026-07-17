@@ -1,0 +1,37 @@
+<svg width="280" height="200" viewBox="0 0 280 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="140" cy="100" r="85" fill="#E8F5E3" opacity="0.5"/>
+
+  <!-- Person -->
+  <circle cx="90" cy="52" r="18" fill="#FDDCB5"/>
+  <ellipse cx="90" cy="44" rx="18" ry="10" fill="#3D2B1F"/>
+  <path d="M64 118 Q90 96 116 118 L111 172 L69 172 Z" fill="#3A9B33"/>
+  <!-- Arms raised holding phone -->
+  <path d="M66 122 Q44 110 38 95" stroke="#FDDCB5" stroke-width="11" stroke-linecap="round"/>
+  <path d="M114 122 Q136 108 144 90" stroke="#FDDCB5" stroke-width="11" stroke-linecap="round"/>
+  <!-- Legs -->
+  <path d="M77 172 L72 198" stroke="#1E4D14" stroke-width="9" stroke-linecap="round"/>
+  <path d="M103 172 L108 198" stroke="#1E4D14" stroke-width="9" stroke-linecap="round"/>
+
+  <!-- Phone being held up -->
+  <rect x="130" y="50" width="76" height="118" rx="10" fill="#1E4D14"/>
+  <rect x="137" y="61" width="62" height="96" rx="5" fill="#F0FDF4"/>
+  <!-- Camera viewfinder -->
+  <path d="M142 72 L142 67 L147 67" stroke="#3A9B33" stroke-width="2" stroke-linecap="round"/>
+  <path d="M194 72 L194 67 L189 67" stroke="#3A9B33" stroke-width="2" stroke-linecap="round"/>
+  <path d="M142 150 L142 155 L147 155" stroke="#3A9B33" stroke-width="2" stroke-linecap="round"/>
+  <path d="M194 150 L194 155 L189 155" stroke="#3A9B33" stroke-width="2" stroke-linecap="round"/>
+  <!-- Clothing item on screen -->
+  <path d="M152 100 L161 91 L168 94 L175 91 L184 100 L179 104 L179 122 L157 122 L157 104 Z" fill="#C5ECC2" stroke="#2D7A28" stroke-width="1.5"/>
+  <!-- Scan animation line -->
+  <line x1="139" y1="108" x2="197" y2="108" stroke="#5CB856" stroke-width="1.5" opacity="0.8"/>
+  <!-- Notch -->
+  <rect x="158" y="54" width="20" height="4" rx="2" fill="#3A9B33" opacity="0.35"/>
+  <!-- Camera shutter button -->
+  <circle cx="168" cy="166" r="6" fill="#3A9B33" opacity="0.5"/>
+
+  <!-- Flash / sparkles -->
+  <path d="M30 80 L32 87 L39 89 L32 91 L30 98 L28 91 L21 89 L28 87 Z" fill="#FFD166" opacity="0.8"/>
+  <circle cx="220" cy="45" r="5" fill="#8FD48A" opacity="0.6"/>
+  <circle cx="232" cy="30" r="3" fill="#C5ECC2"/>
+  <circle cx="25" cy="155" r="4" fill="#8FD48A" opacity="0.5"/>
+</svg>
